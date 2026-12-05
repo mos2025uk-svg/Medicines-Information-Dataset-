@@ -1,0 +1,58 @@
+
+=== TACHE 2 (top 20) ===
+ # ID     score tier    Ptop     r80  alt  sujet
+ 1 T2-01   92.8 high    1.00     1-1  8/8  Agence de voyages / voyages organisés (préparer un voyage)
+ 2 T2-06   67.8 high    0.97    2-10  8/8  Club sportif / salle de sport / club de randonnée (inscription)
+ 3 T2-02   67.6 high    0.97    2-10  8/8  Fête de l'école (parent d'élève)
+ 4 T2-15   61.9 high    0.93    3-13  7/8  Voyage / vacances au Canada ou au Québec (ami ou collègue de retour, conseils)
+ 5 T2-17   61.1 high    0.97    3-11  7/8  Garde d'enfant / baby-sitting (enfant d'un ami ou d'un voisin)
+ 6 T2-14   59.4 high    0.88    4-17  6/8  Rendre visite à un ami au Canada en décembre (climat, bagages, activités d'hiver)
+ 7 T2-18   58.1 high    0.93    3-14  8/8  Cours de loisir (dessin, guitare, photo, pâtisserie, danse, jardinage, cuisine)
+ 8 T2-03   57.3 high    0.92    4-15  8/8  Colocation / chambre à louer (questions au colocataire ou au propriétaire)
+ 9 T2-34   56.0 high    0.82    6-19  6/8  Bibliothèque (accueil, inscription, conditions de prêt)
+10 T2-04   55.7 high    0.79    3-20  7/8  Louer un appartement (agent immobilier / propriétaire / ami en grande ville)
+11 T2-25   55.5 high    0.84    6-19  8/8  Activités municipales / centre culturel / ludothèque / clubs pour nouveaux arrivants
+12 T2-11   51.7 medium  0.74    8-21  6/8  Restaurant : fête d'anniversaire / dîner entre collègues
+13 T2-08   50.5 medium  0.73    9-20  5/8  Accueil / installation dans une ville (un ami vous accueille ; vivre à Ottawa)
+14 T2-24   47.7 medium  0.57    8-28  6/8  Musée / zoo / office de tourisme (parc de loisirs)
+15 T2-05   45.6 medium  0.44    8-28  5/8  Vélo à Ottawa (pistes cyclables, location, équipement) / location de vélo
+16 T2-12   44.9 medium  0.44    9-28  3/8  Vente d'affaires (avant un départ à l'étranger ; vélo, meubles, instrument, voiture)
+17 T2-13   44.1 lower   0.40   12-23  0/8  Vie de quartier / commerces pour un nouvel arrivant
+18 T2-09   42.1 lower   0.25   12-27  1/8  Transports en commun (ville d'un ami, Montréal, nouvel arrivant)
+19 T2-07   40.5 lower   0.17   13-30  3/8  Maison de vacances à louer (bord de mer / été)
+20 T2-16   39.8 lower   0.16   14-31  1/8  Week-end / séjour d'un ami (de retour d'un week-end ou d'un séjour sportif)
+
+=== TACHE 3 (top 20) ===
+ # ID     score tier    Ptop     r80  alt  sujet
+ 1 T3-05   76.4 high    1.00     1-5  8/8  Écrans / téléphone portable et enfants (temps d'écran, interdire, à l'école)
+ 2 T3-04   68.5 high    0.99     1-8  8/8  Internet / réseaux sociaux : rapprochent-ils ou isolent-ils les gens ?
+ 3 T3-10   65.4 high    0.99     1-8  8/8  S'adapter / s'intégrer dans un pays étranger (efforts du pays d'accueil)
+ 4 T3-01   64.0 high    0.93    2-14  8/8  Il faut protéger tous les animaux en danger
+ 5 T3-18   57.3 high    0.83    3-18  8/8  Téléphone portable : en changer souvent / peut-on vivre sans ?
+ 6 T3-20   55.9 high    0.94    3-14  6/8  Animal de compagnie (personnes âgées ; en posséder un)
+ 7 T3-19   54.8 high    0.89    4-16  5/8  S'informer : refuser les actualités télévisées / médias sur Internet
+ 8 T3-08   53.9 high    0.83    4-18  7/8  Travailler jusqu'à 70 ans
+ 9 T3-02   53.6 high    0.91    4-15  7/8  Vivre dans un pays sans parler sa langue / connaître un pays sans sa langue
+10 T3-07   52.6 medium  0.71    3-22  8/8  Lire est une perte de temps / utilité des livres aujourd'hui
+11 T3-21   50.4 high    0.77    5-21  6/8  Partir vivre / étudier à l'étranger (motivations, avec ses proches)
+12 T3-12   48.4 medium  0.74    7-21  8/8  Interdire / limiter les voitures dans les centres-villes
+13 T3-09   46.6 medium  0.65    7-22  6/8  Vivre longtemps à l'étranger fait-il oublier sa culture d'origine ?
+14 T3-11   45.1 medium  0.58    9-26  6/8  Les transports publics devraient être gratuits
+15 T3-06   41.9 medium  0.41    9-39  4/8  Le plus important : être heureux au travail / le salaire
+16 T3-03   41.8 medium  0.43    9-32  5/8  Peut-on vivre sans Internet ? / Internet nous rend-il heureux ?
+17 T3-37   40.9 medium  0.45    9-34  2/8  Diversité sociale et culturelle à l'école
+18 T3-38   40.9 medium  0.42    9-35  1/8  Obliger les organisations à former régulièrement leur personnel
+19 T3-15   40.1 lower   0.35   13-31  1/8  Changer de métier / plusieurs métiers dans une carrière
+20 T3-28   39.6 lower   0.37   11-35  1/8  Tourisme (de masse) et protection de l'environnement
+
+=== BACK-TEST ===
+T2 freq     cutoff 2025-12 -> 2026-01..2026-01: 3/15 hits (random 2.2), recall 0.38, lift 1.35
+T2 freq+set cutoff 2025-12 -> 2026-01..2026-01: 3/15 hits (random 2.2), recall 0.38, lift 1.35
+T2 freq     cutoff 2026-08 -> 2026-09..2026-12: 11/15 hits (random 8.9), recall 0.34, lift 1.24
+T2 freq+set cutoff 2026-08 -> 2026-09..2026-12: 10/15 hits (random 8.9), recall 0.31, lift 1.12
+T3 freq     cutoff 2025-12 -> 2026-01..2026-01: 0/15 hits (random 2.2), recall 0.0, lift 0.0
+T3 freq+set cutoff 2025-12 -> 2026-01..2026-01: 0/15 hits (random 2.2), recall 0.0, lift 0.0
+T3 freq     cutoff 2026-08 -> 2026-09..2026-12: 3/15 hits (random 5.5), recall 0.14, lift 0.55
+T3 freq+set cutoff 2026-08 -> 2026-09..2026-12: 2/15 hits (random 5.5), recall 0.09, lift 0.36
+
+Wrote prediction_output.md and prediction_scores.csv
